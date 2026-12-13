@@ -1,3 +1,14 @@
+<!-- GEN-CATALOG-OVERVIEW -->
+## О проекте / About
+
+**RU.** Утилита диагностики и исправления конфликтов модов Project Zomboid с резервными копиями. Подробные инструкции доступны на [русском](README.ru.md) и английском (ниже).
+
+**EN.** Project Zomboid mod diagnostics and conflict repair with backups. Detailed documentation is available in English below and [Russian](README.ru.md).
+
+[Каталог / Portfolio](https://genocide12.github.io/) · [GitHub](https://github.com/Genocide12/pz-workshop-doctor) · [Открыть / Open](https://genocide12.github.io/pz-workshop-doctor/)
+
+<!-- /GEN-CATALOG-OVERVIEW -->
+
 <p align="center">
   <img src="docs/img/banner.png" alt="PZ Workshop Doctor" width="100%">
 </p>
